@@ -155,9 +155,9 @@ colorama==0.4.6 ; sys_platform == 'win32' \
     #   consolekit
     #   pylint
     #   pytest
-consolekit==1.9.0 \
-    --hash=sha256:2997e9d18995e024c5338d5f4b20394ec5f962ccefebce1b2a8ffa3bca507cf0 \
-    --hash=sha256:81e3c514eaba8d0174400d2096cd7e72374d311bad65f3363a0ebf1693f4c374
+consolekit==2.0.0 \
+    --hash=sha256:0f78503ff1adce952609c9a3985e438f00c43c27ebe4ed7c63da9e324e7f09f1 \
+    --hash=sha256:c25677cda6272368e0385e28ce5931ffc4db1f9d47dfc8b675874199282ded3e
     # via pyproject-parser
 cyclonedx-bom==7.0.0 \
     --hash=sha256:3efeec32c099a5b05cc0f73ebd70bbab66549950f046be07da6efc3eae8cdaed \
